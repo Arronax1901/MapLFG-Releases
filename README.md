@@ -1,6 +1,6 @@
-# Map LFG for Raidcore Nexus
+# Map LFG - Guild Wars 2 (GW2) LFG Watcher, Quickplay & Squad Builder (Nexus Addon)
 
-A Guild Wars 2 addon that opens the native Looking For Group (LFG) window directly to your current map's category, monitors LFG subcategories in the background, and generates commander squad messages.
+Fast group finding and instant LFG checks for Guild Wars 2. Open the native Looking For Group (LFG) window straight to your current map with one keypress, monitor LFG categories in the background via a compact overlay, queue Fractal & Raid Quickplay, and post or edit commander squad listings directly.
 
 ## Disclaimer
 
@@ -10,42 +10,47 @@ This addon is designed to comply with the official ArenaNet Third Party Program 
 
 ## Screenshots
 
-| Quick LFG & HUD Pin | Squad Builder & LFG Generator | LFG Watcher Settings |
-| :---: | :---: | :---: |
-| ![Quick LFG](screenshots/screenshot_quick_lfg.png) | ![Squad Builder](screenshots/screenshot_squad_builder.jpg) | ![LFG Watcher](screenshots/screenshot_lfg_watcher.png) |
+| LFG & Watcher Overlay + Quick Edit | Squad Builder |
+| :---: | :---: |
+| ![Map LFG Watcher Overlay](screenshots/gw2-map-lfg-watcher-overlay.jpg) | ![Map LFG Squad Builder](screenshots/gw2-map-lfg-squad-builder.jpg) |
+
+| Quick Slots | Settings & Live Search |
+| :---: | :---: |
+| ![Map LFG Quick Slots](screenshots/gw2-map-lfg-quick-slots.jpg) | ![Map LFG Settings](screenshots/gw2-map-lfg-settings.jpg) |
 
 ## Features
 
-- **Instant Map Navigation:** Press ALT+L (or click the Quick-Access icon) to open the GW2 LFG panel directly to the category matching your current zone.
-- **LFG Watcher (Background Monitor):** Monitors a selected LFG subcategory without keeping the heavy native window open. Notifies you via audio pings and an optional compact HUD pin.
-- **Accurate Live Squad Counts:** Displays true live group counts (e.g. 3/10, 40/50) and locked squad commander names.
-- **Keyword & Block Filters:** Filter listings by required terms or block unwanted text (such as sell runs or guild recruitments).
-- **Commander Squad Builder & LFG Generator:** Quickly create formatted LFG messages with boon roles (BoonHeal, BoonDPS, DPS, Tank, Kiter) and post directly to squad (/d) or party (/p).
-- **In-Game Map Overrides:** Redirect any zone (e.g., Mistlock Sanctuary -> Raids) directly via in-game dropdown menus in the settings.
-- **Smart World Boss Detection:** Automatically switches Central Tyria LFG to World Bosses when a world boss or the Ley-Line Anomaly is active in your current zone.
-- **Custom Shortcut Slots:** Up to 5 user-configurable quick-access slots with dedicated Nexus keybinds.
+- **Instant Map LFG Navigation:** Press `ALT + L` (or click the Quick-Access icon) to open the native GW2 LFG directly to your current zone, with optional repeat-key Toggle-Close.
+- **Smart World Boss, Portal & Convergence Detection:** Automatically switches LFG for active World Bosses, Ley-Line Anomaly, all 8 Core Dungeon portals, Lion's Arch (Fractals & Dungeons), and Lowland Shore / Mount Balrior & Outer Nayos Convergences.
+- **LFG Watcher & Floating Overlay:** Monitors 1 LFG subcategory at a time (matching the native LFG to avoid extra server requests) with accurate live squad sizes (5/10/50-man), 1-click Join & Whisper, Keyword/Block filters, Follow Current Map LFG, Combat Transparency, and Sound Alerts.
+- **Commanders on Same Map Instance/ID:** Lists active Commander tags on your current map instance/ID with 1-click Join and Whisper.
+- **Direct Post, Edit & Unlist LFG:** Post, update, move, or unlist your party/squad LFG directly from the Squad Builder or the Watcher's compact Edit LFG popup.
+- **Squad Builder (Simple / Medium / Advanced):** Build formatted 5-, 10-, or 50-man squad descriptions with a visual Subgroup Grid, boon pairing, role counters, and custom presets.
+- **Fractal & Raid Quickplay Shortcuts:** Open Quickplay LFG or start Quickplay matchmaking search directly from the window, Watcher overlay, Quick Menu, or keybinds.
+- **In-Game Map Overrides & Quick Slots:** Redirect any map directly via Change Target and configure up to 5 Quick Slots for the Quick Menu and optional Nexus hotkeys.
+- **Unified Searchable Settings & Full EN/DE Localization:** Live search across all settings inside the addon window, automatically matching your Raidcore Nexus language.
 
 ## Controls & Keybinds
 
 | Action | Default Keybind | Description |
 | :--- | :--- | :--- |
 | **Open Current Map LFG** | `ALT + L` | Opens LFG directly to your current zone |
-| **Map LFG Settings** | `ALT + SHIFT + L` | Opens settings, Squad Builder, and Watcher configuration |
+| **Map LFG Window** | `ALT + SHIFT + L` | Opens LFG & Watcher, Squad Builder, Quick Slots & Settings |
 | **Quick-Access Icon** | Left Click | Opens current map LFG |
-| **Quick-Access Context** | Right Click | Opens shortcut context menu and settings |
+| **Quick-Access Context** | Right Click | Opens Quick Menu, Quickplay, Watcher toggle & Quick Slots |
 
-Keybinds can be customized at any time in the Raidcore Nexus settings (`CTRL + O`).
+Additional optional keybinds (LFG Watcher toggle, Quick Menu, Fractal/Raid Quickplay, Quick Slots 1-5) are managed automatically in Raidcore Nexus (`Addons -> Map LFG -> Configure`).
 
 ## Installation
 
-### Method 1: In-Game Addon Library (Recommended)
+### Method 1: Raidcore Nexus Addon Library (Recommended)
 1. Open the Nexus menu in-game (`CTRL + O`).
 2. Go to the **Addon Library** tab.
 3. Search for **Map LFG** and click **Install**.
 
 ### Method 2: Manual Installation
 1. Ensure Raidcore Nexus is installed.
-2. Download `Map_LFG.dll` from the latest Release.
+2. Download `Map_LFG.dll` from the latest [Release](../../releases).
 3. Place `Map_LFG.dll` into your `Guild Wars 2/addons/` folder.
 4. Restart Guild Wars 2 or load the addon via the Nexus overlay (`CTRL + O`).
 

@@ -30,49 +30,37 @@ jobs:
           body = os.environ.get("RELEASE_BODY", "").strip() or "No release notes provided."
           rel_url = os.environ.get("RELEASE_URL", "")
 
-          if len(body) <= 1024:
-              description = f"A new version **{tag}** is now live on GitHub!"
-              fields = [
-                  {
-                      "name": "What's New",
-                      "value": body,
-                      "inline": False
-                  }
-              ]
-          else:
-              if len(body) > 3800:
-                  body = body[:3790] + "..."
-              description = f"A new version **{tag}** is now live on GitHub!\n\n**What's New**\n{body}"
-              fields = []
+          if len(body) > 3800:
+              body = body[:3790] + "..."
 
-          fields.extend([
+          fields = [
               {
-                  "name": "How to Install / Update",
-                  "value": "Open Nexus (`CTRL + O`) -> **Addon Library** -> Search **Map LFG** -> Click **Install** / **Update**.",
+                  "name": "Install & Updates",
+                  "value": "Updates automatically via Nexus. New users: `CTRL + O` -> **Addon Library** -> **Map LFG** -> **Install**.",
                   "inline": False
               },
               {
                   "name": "Links",
-                  "value": f"[View on GitHub]({rel_url}) | [Download Map_LFG.dll](https://github.com/Arronax1901/MapLFG-Releases/releases/download/{tag}/Map_LFG.dll)",
+                  "value": f"[GitHub Release]({rel_url}) | [Download Map_LFG.dll](https://github.com/Arronax1901/MapLFG-Releases/releases/download/{tag}/Map_LFG.dll)",
                   "inline": False
               }
-          ])
+          ]
 
           payload = {
               "username": "Map LFG Bot",
               "avatar_url": "https://raw.githubusercontent.com/Arronax1901/MapLFG-Releases/main/icon.png",
               "embeds": [
                   {
-                      "title": f"Map LFG ({tag}) - New Release",
+                      "title": f"Map LFG {tag}",
                       "url": rel_url,
-                      "description": description,
+                      "description": body,
                       "color": 16753920,
                       "fields": fields,
                       "thumbnail": {
                           "url": "https://raw.githubusercontent.com/Arronax1901/MapLFG-Releases/main/icon.png"
                       },
                       "footer": {
-                          "text": "Map LFG | Created by arronax.5471"
+                          "text": "Map LFG by arronax.5471"
                       }
                   }
               ]
